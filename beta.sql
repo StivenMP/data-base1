@@ -32,7 +32,7 @@ CREATE TABLE useres(
 
 );
 
-insert into users(id_number, firstname, lastname, mobile_numbre, email, password)
+insert into user(id_number, firstname, lastname, mobile_numbre, email, password)
 values ('456879445', 'stiven', 'pianda', '32154668', 'estiven@email', '1246879');
 
 Table countries {
